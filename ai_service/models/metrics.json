@@ -1,0 +1,188 @@
+{
+  "accuracy": 0.22641509433962265,
+  "macro_f1": 0.22422798861320067,
+  "weighted_f1": 0.22404791774983068,
+  "precision": 0.22573999012816767,
+  "recall": 0.22661064425770308,
+  "per_class_metrics": {
+    "Build": {
+      "precision": 0.2115,
+      "recall": 0.2588,
+      "f1": 0.2328,
+      "support": 85
+    },
+    "Drop": {
+      "precision": 0.2921,
+      "recall": 0.3095,
+      "f1": 0.3006,
+      "support": 84
+    },
+    "Hold": {
+      "precision": 0.2113,
+      "recall": 0.1765,
+      "f1": 0.1923,
+      "support": 85
+    },
+    "Turn Left": {
+      "precision": 0.2097,
+      "recall": 0.1529,
+      "f1": 0.1769,
+      "support": 85
+    },
+    "Turn Right": {
+      "precision": 0.2041,
+      "recall": 0.2353,
+      "f1": 0.2186,
+      "support": 85
+    }
+  },
+  "class_distribution": {
+    "Turn Right": 424,
+    "Drop": 424,
+    "Build": 424,
+    "Turn Left": 424,
+    "Hold": 424
+  },
+  "feature_importances": [
+    {
+      "name": "num__DLS_deg_per_100ft",
+      "importance": 0.1546
+    },
+    {
+      "name": "num__SW",
+      "importance": 0.1504
+    },
+    {
+      "name": "num__RPM_demo",
+      "importance": 0.1257
+    },
+    {
+      "name": "num__Torque_kftlb",
+      "importance": 0.1115
+    },
+    {
+      "name": "num__WOB_klbf",
+      "importance": 0.085
+    },
+    {
+      "name": "num__VSH",
+      "importance": 0.0725
+    },
+    {
+      "name": "num__Vibration_g",
+      "importance": 0.0701
+    },
+    {
+      "name": "num__ROP_ft_hr",
+      "importance": 0.0604
+    },
+    {
+      "name": "num__PHIF",
+      "importance": 0.0518
+    },
+    {
+      "name": "num__KLOGH",
+      "importance": 0.0444
+    },
+    {
+      "name": "num__Azimuth_deg",
+      "importance": 0.0322
+    },
+    {
+      "name": "Formation_Class_Transition",
+      "importance": 0.024
+    },
+    {
+      "name": "Formation_Class_Shale-prone",
+      "importance": 0.0174
+    },
+    {
+      "name": "Formation_Class_Cleaner sand",
+      "importance": 0.0
+    },
+    {
+      "name": "num__Inclination_deg",
+      "importance": 0.0
+    }
+  ],
+  "feature_names": [
+    "WOB_klbf",
+    "RPM_demo",
+    "ROP_ft_hr",
+    "PHIF",
+    "VSH",
+    "SW",
+    "KLOGH",
+    "Torque_kftlb",
+    "Vibration_g",
+    "DLS_deg_per_100ft",
+    "Inclination_deg",
+    "Azimuth_deg",
+    "Formation_Class"
+  ],
+  "algorithm": "GB-balanced + CalibratedClassifierCV",
+  "n_estimators": 60,
+  "timestamp": "2026-04-19T03:36:33.335685",
+  "model_version": "rf-cal-v2",
+  "dataset_info": {
+    "total_samples": 2120,
+    "train_samples": 1696,
+    "test_samples": 424,
+    "features": 15,
+    "split_ratio": 0.8
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Build",
+      "Drop",
+      "Hold",
+      "Turn Left",
+      "Turn Right"
+    ],
+    "matrix": [
+      [
+        22,
+        16,
+        15,
+        10,
+        22
+      ],
+      [
+        16,
+        26,
+        12,
+        15,
+        15
+      ],
+      [
+        18,
+        14,
+        15,
+        16,
+        22
+      ],
+      [
+        19,
+        13,
+        21,
+        13,
+        19
+      ],
+      [
+        29,
+        20,
+        8,
+        8,
+        20
+      ]
+    ]
+  },
+  "overfit_check": {
+    "train_accuracy": 0.2866,
+    "test_accuracy": 0.2264,
+    "train_macro_f1": 0.2833,
+    "test_macro_f1": 0.2242,
+    "accuracy_gap": 0.0601,
+    "f1_gap": 0.0591
+  }
+}
